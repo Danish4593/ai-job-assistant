@@ -1,0 +1,42 @@
+
+{
+  "manifest_version": 3,
+  "name": "AI Job Application Assistant",
+  "version": "1.2.0",
+  "description": "AI-powered job application assistant.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://chatgpt.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.linkedin.com/*",
+        "https://*.indeed.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    },
+    {
+      "matches": [
+        "https://chatgpt.com/*"
+      ],
+      "js": ["chatgpt.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["resume.txt"],
+      "matches": [
+        "https://www.linkedin.com/*",
+        "https://*.indeed.com/*"
+      ]
+    }
+  ]
+}

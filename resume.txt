@@ -1,0 +1,65 @@
+MOHD DANISH ​
+PHP/Laravel Developer | Backend & Full Stack Developer | REST APIs | Scalable Applications​
+​
+Phone: +91 8433419916​
+Email: danish4593@gmail.com ​
+LinkedIn: https://www.linkedin.com/in/mohd-danish-64930521a/ ​
+GitHub: https://github.com/Danish4593​
+Portfolio: https://portfolio-eight-tau-52.vercel.app/​
+Location: India | Open to Relocation (UAE) ​
+​
+SUMMARY​
+PHP/Laravel Developer with 5+ years of hands-on experience building, maintaining, and optimizing scalable web
+applications and business platforms. Strong expertise in PHP, Laravel, MySQL, REST APIs, JavaScript, Vue.js, Git,
+and Linux environments. Experienced in developing new features, debugging production issues, refactoring
+existing code, optimizing database queries and application performance, implementing caching, and integrating
+third-party APIs and payment gateways. Experience working in Agile/Scrum environments, collaborating with
+product and business stakeholders, and delivering reliable solutions for high-traffic applications.
+
+SKILLS​
+Backend: PHP, Laravel, OOP, MVC, Node.js, RESTful APIs, Microservices​
+Frontend: JavaScript, Vue.js, React.js, Next.js, HTML5, CSS3, jQuery, Bootstrap​
+Database: SQL, NoSQL, MySQL, PostgreSQL, MongoDB, Database Design, SQL Query Optimization​
+Performance: Caching, Application Optimization, Query Optimization, Refactoring, Debugging​
+Cloud & Infrastructure: AWS EC2, S3, RDS, Lambda, Docker, Linux, Nginx​
+Development: Git, GitHub, CI/CD, Code Review, Clean Code, Application Security​
+Tools & Methodologies: Jira, Trello, Agile/Scrum, Sprint Planning, Technical Troubleshooting​
+Integrations: Third-Party APIs, Payment Gateways, Authentication & Authorization​
+​
+EXPERIENCE​
+Full Stack Developer​
+CTA Apparels Private Limited Noida, India July 2025 – Present ​
+• Developed and optimized PHP/Laravel REST APIs handling 30K+ daily requests, focusing on reliability,​
+  scalability, and application performance.​
+• Designed and implemented backend workflows using Laravel, MySQL, AWS RDS, and serverless AWS services.​
+• Developed new features based on business requirements while maintaining and improving existing application​
+  functionality.​
+• Investigated and resolved backend, API, and production issues through systematic debugging and root-cause​
+  Analysis.​
+• Optimized application workflows and database operations to improve performance and reliability.​
+
+
+Laravel & VUE Developer​
+DigitalFox Mohali, India Nov 2021 – July 2025 ​          ​       ​      ​
+• Built reusable backend modules and implemented new features based on business and product requirements.​
+• Developed two-factor authentication and real-time chat functionality supporting 2,000+ active users.​
+• Integrated third-party services and Stripe payment gateway for secure payment and transaction workflows.​
+• Debugged application and production issues, identified root causes, and implemented reliable fixes.​
+​
+PROJECTS​
+TrustLine | CTA apparels​
+KYC Verification Portal ( https://kyc.trln.in/ )​
+• Integrated KRA, Aadhaar eKYC, DigiLocker, bank penny-drop, and payment gateway APIs. ​
+• Developed secure backend workflows for automated KYC and financial verification.​
+• Built scalable API-driven functionality for user verification and document processing. ​
+​
+Doctalkgo — Medical SaaS Platform ( https://staging.prescribery.com/ )​
+• Worked on a SaaS platform enabling secure communication between doctors and patients..​
+• Developed workforce management modules supporting 1,500+ employees. ​
+• Integrated Stripe recurring payments for subscription/payment workflows.​
+​
+EDUCATION​
+Bachelor of Computer Science and Engineering Government Polytechnic, Kaladhungi June 2016 – June 2018​
+LANGUAGES​
+English (Professional), Hindi (Native)​
+
